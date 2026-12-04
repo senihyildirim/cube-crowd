@@ -7,6 +7,8 @@ heads for the bus stop. People climb into a bus of their colour if one is at
 the stop; everyone else waits. A full bus drives off and the next one in its
 column pulls up. Fill every bus before the waiting area overflows.
 
+**Play:** https://senihyildirim.github.io/cube-crowd/
+
 Three levels: Easy, Medium and Hard.
 
 ## Run locally
